@@ -2,18 +2,14 @@
 
 {
   "commandMode.exitEditMode": {
-
-# =============================================================================
-# use your favorite keys here
-# this one will also work: "keys": ["Ctrl", "C"]
-# =============================================================================
-
     "keys": ["k", "k"],
     "selector": ".CodeMirror",
     "timeout": 400
   }
 }
 
+use your favorite keys here
+this one will also work: "keys": ["Ctrl", "C"]
 
 In your Databricks workspace, go to your user profile (top-right → click your name/initials)
 Choose Settings → User Settings
