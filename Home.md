@@ -2,10 +2,12 @@
 
 {
   "commandMode.exitEditMode": {
-<!-- This is a hidden comment 
---- use your favorite keys here
---- this one will also work: "keys": ["Ctrl", "C"]
--->
+
+# =============================================================================
+# use your favorite keys here
+# this one will also work: "keys": ["Ctrl", "C"]
+# =============================================================================
+
     "keys": ["k", "k"],
     "selector": ".CodeMirror",
     "timeout": 400
